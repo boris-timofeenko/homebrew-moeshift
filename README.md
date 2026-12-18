@@ -7,13 +7,19 @@ The fork adds two Qwen4-35B-A3B setups to the first-run wizard that use Unsloth'
 ## Installation
 
 ```sh
+brew tap boris-timofeenko/moeshift
+brew trust boris-timofeenko/moeshift
 brew install boris-timofeenko/moeshift/moeshift
 ```
+
+Recent Homebrew loads formulae from third-party taps only after `brew trust`.
 
 If you already have the official formula, remove it first; your models in `~/.moeshift` and your config stay:
 
 ```sh
 brew uninstall davide-troiani/moeshift/moeshift
+brew tap boris-timofeenko/moeshift
+brew trust boris-timofeenko/moeshift
 brew install boris-timofeenko/moeshift/moeshift
 ```
 
